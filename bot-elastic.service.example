@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Bot Elastic
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/Bot_Elastic
+Environment=TELEGRAM_BOT_TOKEN=ISI_TOKEN_BOT_KAMU
+ExecStart=/usr/bin/python3 /opt/Bot_Elastic/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
